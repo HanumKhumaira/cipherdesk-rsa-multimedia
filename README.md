@@ -227,10 +227,6 @@ RSA_Multimedia_Web_dan_GUI/
 - Riwayat antarmuka bersifat sementara, bukan log audit permanen.
 - Keamanan kriptografi yang digunakan tidak otomatis berarti seluruh aplikasi aman; prototipe ini belum diaudit secara independen.
 
-## Dokumentasi Tampilan
-
-Project memiliki dua mode dengan **satu desain**. Screenshot asli dapat ditambahkan pada direktori `docs/screenshots/` setelah diverifikasi dan dibersihkan dari nama file atau informasi sensitif. Gunakan gambar dashboard web dan jendela desktop untuk menunjukkan konsistensi tampilannya.
-
 ## Referensi Teknis
 
 - [NIST FIPS 197 — Advanced Encryption Standard (AES)](https://csrc.nist.gov/pubs/fips/197/final)
