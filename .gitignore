@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+*.rsmedia
+*.zip
+.env
+kunci_rsa/
+output/
+uploads/
+.DS_Store
+Thumbs.db
+.venv_gui/
+.env.*
+DATA_UJI_RSA/

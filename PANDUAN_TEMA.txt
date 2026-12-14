@@ -1,0 +1,5 @@
+TEMA PINK + SAGE GREEN + BEIGE
+
+Untuk project yang sudah berjalan, cukup ganti static/style.css dengan file baru ini.
+Stop server (Ctrl+C), jalankan kembali python server.py, lalu Chrome Ctrl+Shift+R.
+Tidak perlu mengubah server.py atau file kunci.

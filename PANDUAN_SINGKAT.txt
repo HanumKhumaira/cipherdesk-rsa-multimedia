@@ -1,0 +1,20 @@
+RSA MULTIMEDIA WEB — PANDUAN MENJALANKAN
+
+1. Buka folder RSA_Multimedia_Web dengan VSCode.
+2. Buka Terminal PowerShell.
+3. Jalankan:
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe server.py
+
+4. Buka Chrome/Edge di http://127.0.0.1:5000
+5. Generate pasangan kunci RSA di menu RSA Key, atau gunakan kunci RSA lama.
+6. Pilih sampai 10 file di menu Enkripsi / Dekripsi. Maks 10 MiB per file.
+7. Hasil proses diunduh dalam ZIP beserta ringkasan.json.
+
+PENTING:
+- Port localhost hanya dari komputer yang menjalankan Python server.
+- Jangan menaruh private.pem dan password di GitHub.
+- Jangan host aplikasi ini ke internet tanpa autentikasi dan HTTPS.
+- RSA-Multimedia-Web tetap menerima file .rsmedia versi lama.
